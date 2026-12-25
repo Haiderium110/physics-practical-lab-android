@@ -1,0 +1,22 @@
+# Gradle / build outputs
+.gradle/
+build/
+app/build/
+captures/
+.cxx/
+
+# Local environment / SDK path
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.DS_Store
+
+# Signing keys
+*.jks
+*.keystore
+
+# Logs & temp files
+*.log
+/hs_err_pid*
